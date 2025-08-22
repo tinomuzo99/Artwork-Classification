@@ -1,0 +1,24 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python virtual environment
+.env/
+.venv/
+env/
+venv/
+
+# PyTorch model weights and checkpoints
+*.pth
+*.pt
+
+# CSV or generated outputs
+*.csv
+
+# System files
+.DS_Store
+Thumbs.db
